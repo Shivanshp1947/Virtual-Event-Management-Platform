@@ -25,41 +25,45 @@ A comprehensive backend system built with Node.js and Express to manage virtual 
    git clone <your-repository-url>
    cd <repository-folder>
 
-2. **Install dependencies:**
+## 2. Install Dependencies
+    ```bash
     npm install
 
-3. **Configure Environment Variables**
-    Create a .env file in the root directory:
+
+3. Configure Environment Variables
+Create a .env file in the root directory and add:
+    ```bash
     PORT=4000
     JWT_SECRET=your_secure_random_string
     EMAIL_USER=your_gmail@gmail.com
     EMAIL_PASS=your_16_digit_google_app_password
 
 4. **Run the Application:**
+    ```bash
     npm start
 
 5. **Run Tests**
+    ```bash
     npm test
 
 
 🔌 API Endpoints
 
 1. User Authentication
-Method,Endpoint,Description
-POST,/users/signup,Register a new user
-POST,/users/login,Authenticate and receive a JWT
+Method	Endpoint	Description
+POST	/users/signup	Register a new user
+POST	/users/login	Authenticate user and receive a JWT
 
 2. Event Browsing (All Authenticated Users)
-Method,Endpoint,Description
-GET,/events,Fetch all available events (Requires login)
-
+Method	Endpoint	Description
+GET	/events	Fetch all available events (Requires login)
 
 3. Event Management (Organizers Only)
-Method,Endpoint,Description
-POST,/events,Create a new event
-PUT,/events/:id,Update event details
-DELETE,/events/:id,Remove an event
+Method	Endpoint	Description
+POST	/events	Create a new event
+PUT	/events/:id	Update event details
+DELETE	/events/:id	Remove an event
 
 4. Event Registration (Attendees)
-Method,Endpoint,Description
-POST,/event/:id/register,Register for an event and receive email confirmation
+Method	Endpoint	Description
+POST	/event/:id/register	Register for an event and receive email confirmation
